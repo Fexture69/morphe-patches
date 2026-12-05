@@ -1955,12 +1955,12 @@
           "signatures": null,
           "targets": [
             {
-              "version": "26.31.6",
+              "version": "26.45.0",
               "versionCodes": {
-                "ARM64_V8A": 2915100,
-                "ARMEABI_V7A": 2915100,
-                "X86_64": 2915100,
-                "X86": 2915100
+                "ARM64_V8A": 2945440,
+                "ARMEABI_V7A": 2945440,
+                "X86_64": 2945440,
+                "X86": 2945440
               },
               "isExperimental": false,
               "minSdk": null,
@@ -4085,12 +4085,12 @@
           "signatures": null,
           "targets": [
             {
-              "version": "26.31.6",
+              "version": "26.45.0",
               "versionCodes": {
-                "ARM64_V8A": 2915100,
-                "ARMEABI_V7A": 2915100,
-                "X86_64": 2915100,
-                "X86": 2915100
+                "ARM64_V8A": 2945440,
+                "ARMEABI_V7A": 2945440,
+                "X86_64": 2945440,
+                "X86": 2945440
               },
               "isExperimental": false,
               "minSdk": null,
