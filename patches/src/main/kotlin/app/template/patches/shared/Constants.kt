@@ -1434,14 +1434,6 @@ val SNOWFORECAST_COMPATIBILITY = Compatibility(
         targets = listOf(AppTarget(version = "8.0.8", versionCode = 2145))
     )
 
-val SOCIALGAMEBOX_COMPATIBILITY = Compatibility(
-        name = "Social Gamebox",
-        packageName = "com.app.social_gamebox",
-        appIconColor = 0x7C4DFF,
-        apkFileType = ApkFileType.XAPK,
-        targets = listOf(AppTarget(version = "1.4.3", versionCode = 1027))
-    )
-
 val SOCIALLITE_COMPATIBILITY = Compatibility(
         name = "SocialLite",
         packageName = "com.sociallite.android",
