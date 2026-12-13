@@ -601,7 +601,7 @@ val FLIGHTRADAR_COMPATIBILITY = Compatibility(
         packageName = "com.flightradar24free",
         apkFileType = ApkFileType.XAPK,
         appIconColor = 0x327CB5,
-        targets = listOf(AppTarget(version = "11.13.0", versionCode = 111300000))
+        targets = listOf(AppTarget(version = "11.16.1", versionCode = 111610000))
     )
 
 val FLUD_COMPATIBILITY = Compatibility(

@@ -787,7 +787,7 @@
 
 ## Flightradar24 (com.flightradar24free)
 
-**Supported versions:** `11.13.0`
+**Supported versions:** `11.16.1`
 
 | Patch | Details |
 |---|---|

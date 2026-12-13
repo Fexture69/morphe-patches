@@ -173,7 +173,7 @@ Bug reports must include:
 | 74 | [**Fitbod**](PATCHES.md#fitbod-comfitbodfitbod) | 1 | `8.33.0-0` | [`com.fitbod.fitbod`](https://play.google.com/store/apps/details?id=com.fitbod.fitbod) |
 | 75 | [**Fitia**](PATCHES.md#fitia-comnutritiontechnologiesfitia) | 1 | `26.0.1` | [`com.nutrition.technologies.Fitia`](https://play.google.com/store/apps/details?id=com.nutrition.technologies.Fitia) |
 | 76 | [**FlightAware**](PATCHES.md#flightaware-comflightawareandroidliveflighttracker) | 1 | `5.16.3` | [`com.flightaware.android.liveFlightTracker`](https://play.google.com/store/apps/details?id=com.flightaware.android.liveFlightTracker) |
-| 77 | [**Flightradar24**](PATCHES.md#flightradar24-comflightradar24free) | 1 | `11.13.0` | [`com.flightradar24free`](https://play.google.com/store/apps/details?id=com.flightradar24free) |
+| 77 | [**Flightradar24**](PATCHES.md#flightradar24-comflightradar24free) | 1 | `11.16.1` | [`com.flightradar24free`](https://play.google.com/store/apps/details?id=com.flightradar24free) |
 | 78 | [**Flud**](PATCHES.md#flud-comdelphicoderflud) | 1 | `2.2.2` | [`com.delphicoder.flud`](https://play.google.com/store/apps/details?id=com.delphicoder.flud) |
 | 79 | [**Fuelio**](PATCHES.md#fuelio-comkajdafuelio) | 1 | `10.3.4` | [`com.kajda.fuelio`](https://play.google.com/store/apps/details?id=com.kajda.fuelio) |
 | 80 | [**Genius Scan**](PATCHES.md#genius-scan-comthegrizzlylabsgeniusscanfree) | 1 | `7.41.0` | [`com.thegrizzlylabs.geniusscan.free`](https://play.google.com/store/apps/details?id=com.thegrizzlylabs.geniusscan.free) |
