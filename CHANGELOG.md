@@ -1,3 +1,9 @@
+## [1.24.0-dev.1](https://github.com/rushiforai/morphe-patches/compare/v1.23.2-dev.1...v1.24.0-dev.1) (2026-12-15)
+
+### ✨ New Features
+
+* **life360:** support 26.45.0 (2945440) ([db62a6a](https://github.com/rushiforai/morphe-patches/commit/db62a6a70454d17efa27c2a2b464b53586bf8b74))
+
 ## [1.23.2-dev.1](https://github.com/rushiforai/morphe-patches/compare/v1.23.1...v1.23.2-dev.1) (2026-12-15)
 
 ### 🐛 Bug Fixes

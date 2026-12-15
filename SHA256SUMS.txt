@@ -1,1 +1,1 @@
-2bbf524c957dd96467270611a18981ea21d0daed2974f8bc74c43171e71e8161  patches/build/libs/patches-1.23.2-dev.1.mpp
+bca7a7552c5b8f0d661ae156db3adfdbec0eef92c7f589aea5fd509c20ad8e71  patches/build/libs/patches-1.24.0-dev.1.mpp

@@ -93,7 +93,7 @@ Bug reports must include:
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.23.2-dev.1](https://github.com/rushiforai/morphe-patches/releases/tag/v1.23.2-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**316 patches** across **226 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.24.0-dev.1](https://github.com/rushiforai/morphe-patches/releases/tag/v1.24.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**316 patches** across **226 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -199,7 +199,7 @@ Bug reports must include:
 | 100 | [**komoot**](PATCHES.md#komoot-dekomootandroid) | 1 | `2026.37.5` | [`de.komoot.android`](https://play.google.com/store/apps/details?id=de.komoot.android) |
 | 101 | [**Lark Player**](PATCHES.md#lark-player-comdywxlarkplayer) | 1 | `2026.12.5` | [`com.dywx.larkplayer`](https://play.google.com/store/apps/details?id=com.dywx.larkplayer) |
 | 102 | [**Lawfully**](PATCHES.md#lawfully-comlawfullylawfully_ai_tracker) | 1 | `6.8.2` | [`com.lawfully.lawfully_ai_tracker`](https://play.google.com/store/apps/details?id=com.lawfully.lawfully_ai_tracker) |
-| 103 | [**Life360**](PATCHES.md#life360-comlife360androidsafetymapd) | 2 | `26.31.6` | [`com.life360.android.safetymapd`](https://play.google.com/store/apps/details?id=com.life360.android.safetymapd) |
+| 103 | [**Life360**](PATCHES.md#life360-comlife360androidsafetymapd) | 2 | `26.45.0` | [`com.life360.android.safetymapd`](https://play.google.com/store/apps/details?id=com.life360.android.safetymapd) |
 | 104 | [**LiveScore**](PATCHES.md#livescore-comlivescore) | 1 | `10.3.2` | [`com.livescore`](https://play.google.com/store/apps/details?id=com.livescore) |
 | 105 | [**Lose Weight App for Women**](PATCHES.md#lose-weight-app-for-women-loseweightapploseweightappforwomenwomenworkoutathome) | 1 | `2.4.0` | [`loseweightapp.loseweightappforwomen.womenworkoutathome`](https://play.google.com/store/apps/details?id=loseweightapp.loseweightappforwomen.womenworkoutathome) |
 | 106 | [**m-Indicator**](PATCHES.md#m-indicator-commobondmindicator) | 1 | `18.0.365` | [`com.mobond.mindicator`](https://play.google.com/store/apps/details?id=com.mobond.mindicator) |

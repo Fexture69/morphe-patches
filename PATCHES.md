@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.23.2-dev.1** (`dev`) · **316 patches** across **226 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.24.0-dev.1** (`dev`) · **316 patches** across **226 apps** · back to [README](README.md)
 
 ---
 
@@ -1053,7 +1053,7 @@
 
 ## Life360 (com.life360.android.safetymapd)
 
-**Supported versions:** `26.31.6`
+**Supported versions:** `26.45.0`
 
 | Patch | Details |
 |---|---|

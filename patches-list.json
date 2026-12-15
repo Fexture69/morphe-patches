@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.23.2-dev.1",
+  "version": "1.24.0-dev.1",
   "patches": [
     {
       "name": "AAAD Premium",
@@ -1945,7 +1945,9 @@
       "name": "Material You themed icon",
       "description": "Adds a proper Android adaptive launcher icon and a monochrome Material You themed icon.",
       "default": true,
-      "dependencies": [],
+      "dependencies": [
+        "ResourcePatch"
+      ],
       "compatiblePackages": [
         {
           "packageName": "com.life360.android.safetymapd",
