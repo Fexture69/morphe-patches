@@ -30,10 +30,12 @@ jobs:
       # The patches plugin is published to GitHub Packages, which rejects
       # anonymous reads. settings.gradle.kts reads GITHUB_ACTOR/GITHUB_TOKEN.
       # ubuntu-latest ships the Android SDK, so no sdk.dir is needed here.
+      # buildAndroid (not build) is what adds classes.dex to the bundle;
+      # without it Morphe Manager rejects the file as "built without Android support".
       - name: Build
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: ./gradlew :patches:build -x test --no-daemon
+        run: ./gradlew :patches:buildAndroid --no-daemon
 
       - name: Upload patch bundle
         uses: actions/upload-artifact@v7.0.2
