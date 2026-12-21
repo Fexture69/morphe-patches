@@ -14,8 +14,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  compile:
-    name: Compile patches
+  build:
+    name: Build patches
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -29,7 +29,8 @@ jobs:
 
       # The patches plugin is published to GitHub Packages, which rejects
       # anonymous reads. settings.gradle.kts reads GITHUB_ACTOR/GITHUB_TOKEN.
-      - name: Compile
+      # ubuntu-latest ships the Android SDK, so no sdk.dir is needed here.
+      - name: Build
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: ./gradlew :patches:compileKotlin --no-daemon
+        run: ./gradlew :patches:build -x test --no-daemon
