@@ -824,7 +824,7 @@ val LIFE360_COMPATIBILITY = Compatibility(
         packageName = "com.life360.android.safetymapd",
         apkFileType = ApkFileType.XAPK,
         appIconColor = 0x5D2DE6,
-        targets = listOf(AppTarget(version = "26.45.0", versionCode = 2945440))
+        targets = listOf(AppTarget(version = "26.48.0", versionCode = 2966390))
     )
 
 val LIVESCORE_COMPATIBILITY = Compatibility(
