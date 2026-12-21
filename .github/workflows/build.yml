@@ -34,3 +34,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: ./gradlew :patches:build -x test --no-daemon
+
+      - name: Upload patch bundle
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: patches-mpp-${{ github.sha }}
+          path: patches/build/libs/*.mpp
+          if-no-files-found: error
